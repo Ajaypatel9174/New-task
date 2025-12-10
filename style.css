@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f0f0f0;
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px 0;
+    width: 200px;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.new-task-btn {
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.new-task-btn:hover {
+    background: darkgreen;
+}
+
+.task-card {
+    background: white;
+    padding: 15px;
+    width: 350px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 5px gray;
+}
+
+.btns button {
+    margin-right: 10px;
+}
+
+.export-btn {
+    background: blue;
+    color: white;
+    border-radius: 5px;
+}
